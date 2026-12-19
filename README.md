@@ -13,3 +13,13 @@ Criar um sistema integrado de Atendimento e Execução de Serviços. A ideia é 
 1. clientes acompanhem a realização de serviços em seu veículo;
 2. técnicos sejam capazes de atualizar esses serviços;
 3. administração da oficina tenha o controle e gestão do estoque de insumos, serviços e monitoramento do tempo médio de execução dos serviços.
+
+## DDD
+
+### Dominio
+
+O dominio da Oficina eh prestacao de servico; mais especificamente eh reparo de veiculos.
+
+### Subdominios
+
+- **Subdominio principal: *Sistema de Acompanhamento de Ordem de Servico*** - O diferencial negocial dessa oficina eh o acompanhamento das Ordens de Servico
