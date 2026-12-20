@@ -87,7 +87,7 @@ Uma OS cancelada não segue para execução, finalização ou entrega.
 
 Cliente consulta a lista de Ordens de Serviço vinculadas a ele por meio da API.
 
-O Sistema apresenta, para cada OS, o status atual, a data de criação e um resumo do andamento.
+O Sistema apresenta, para cada OS, o status atual e a data de criação.
 
 Cliente seleciona uma OS e consulta os detalhes. O Sistema apresenta o status atual, os Serviços, os Materiais, o Orçamento e o progresso dos Serviços.
 
@@ -131,21 +131,17 @@ Gerente consulta a lista de Materiais cadastrados.
 
 Gerente cria um novo Material informando seu tipo, custo, quantidade disponível e unidade de medida.
 
-Gerente consulta os detalhes de um Material e atualiza suas informações, incluindo a quantidade disponível. Quando o Material não for mais utilizado, Gerente pode desativá-lo.
+Gerente consulta os detalhes de um Material e atualiza suas informações, incluindo a quantidade disponível.
 
 Gerente consulta a lista de Serviços cadastrados.
 
 Gerente cria um novo Serviço informando seu nome, valor da mão de obra e tempo estimado de conclusão.
 
-Gerente consulta os detalhes de um Serviço e atualiza suas informações. Quando o Serviço não for mais utilizado, Gerente pode desativá-lo.
+Gerente consulta os detalhes de um Serviço e atualiza suas informações.
 
 Quando um Técnico inclui um Material em uma OS, o Sistema verifica se há quantidade disponível suficiente.
 
-O Sistema considera a quantidade disponível como a quantidade atual menos as reservas já feitas para outras OS.
-
-Se houver disponibilidade, o Sistema reserva a quantidade solicitada para a OS. A quantidade física disponível não é reduzida nesse momento.
-
-Quando o Técnico conclui um Serviço da OS, o Sistema baixa do estoque os Materiais reservados e utilizados naquele Serviço.
+Se houver disponibilidade, o Sistema reserva a quantidade solicitada para a OS.
 
 Quando uma OS é cancelada ou quando um Orçamento é rejeitado, o Sistema libera as reservas dos Materiais daquela OS.
 
